@@ -1,1 +1,3 @@
-Welcome to the BitrixHelp wiki!
+# BitrixHelp - wiki-справка по Bitrix
+
+Предлагайте свои идеи для новых заметок. Комментируйте уже существующие.
